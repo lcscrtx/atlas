@@ -1,0 +1,12 @@
+import { RouterProvider } from "react-router-dom"
+
+import { ThemeProvider } from "@/app/providers/theme-provider"
+import { router } from "@/app/router"
+
+export function AppProviders() {
+  return (
+    <ThemeProvider>
+      <RouterProvider router={router} />
+    </ThemeProvider>
+  )
+}
